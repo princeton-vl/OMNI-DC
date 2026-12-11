@@ -108,19 +108,16 @@ Access the model here: `https://huggingface.co/zuoym15/OMNI-DC`. See [demo.py](s
 ### Option 2: Manually Download the Weights
 
 #### Backbone Initialization Files
-Download these `.pt` files to `src/pretrained`:
-```
-https://drive.google.com/drive/folders/1z2sOkIJHtg1zTYiSRhZRzff0AANprx4O?usp=sharing
-```
+Download `pvt.pth`, `resnet18.pth`, and `resnet34.pth` from [Hugging Face](https://huggingface.co/zuoym15/OMNI-DC/tree/main/pretrained) into `src/pretrained`.
 
 #### Pretrained Checkpoints
 Download from 
 ```
 # v1.0
-https://drive.google.com/file/d/1SBRfdhozd-3j6uorjKOMgYGmrd578NvG/view?usp=sharing
+https://huggingface.co/zuoym15/OMNI-DC/resolve/main/model_best_72epochs.pt
 
 # v1.1
-https://drive.google.com/file/d/1ssJYFB3rQD5JEYgG7W6tRJg1hpQKvqPD/view?usp=sharing
+https://huggingface.co/zuoym15/OMNI-DC/resolve/main/modelv1.1_best_72epochs.pt
 ```
 and put it under the `checkpoints` folder.
 
@@ -143,7 +140,7 @@ To run with your own data, prepare an rgb image and the corresponding sparse dep
 
 #### Prepare the datasets
 
-We save all evaluation datasets in a unified form (uniformat), and you can directly download it from [here](https://drive.google.com/file/d/1hCNnjKy0R8yU1_lqqTIUUBYJwrz2Bz71/view?usp=sharing).
+We save all evaluation datasets in a unified form (uniformat), and you can directly download it from [here](https://huggingface.co/datasets/zuoym15/OMNI-DC-Uniformat/resolve/main/uniformat_release.zip).
 Put all npy files under the `datasets/uniformat_release` folder:
 
 ```

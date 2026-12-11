@@ -1,7 +1,7 @@
 ## Validation Datasets
 
 We save all datasets into a unified format (uniformat) for easier testing. You can either download 
-the datasets we pre-genenerated at [this link](https://drive.google.com/file/d/1hCNnjKy0R8yU1_lqqTIUUBYJwrz2Bz71/view?usp=sharing), or you can download the original datasets and process them with the following steps.
+the datasets we pre-genenerated at [this link](https://huggingface.co/datasets/zuoym15/OMNI-DC-Uniformat/resolve/main/uniformat_release.zip), or you can download the original datasets and process them with the following steps.
 
 ### Step 0:
 Create a folder named `datasets` and put all datasets under it.
@@ -145,10 +145,10 @@ ARKitScenes
 
 
 #### VOID 
-First download the zip files (you can use [gdown](https://github.com/wkentaro/gdown)) under `datasets`:
+Download the VOID archive into `datasets`:
 ```
 cd datasets
-https://drive.google.com/open?id=1rzTFD35OCxMIguxLDcBxuIdhh5T2G7h4
+curl -L --fail --retry 3 -o void.zip https://huggingface.co/datasets/zuoym15/Depth-Completion-VOID/resolve/main/void.zip
 ```
 Under the `datasets` folder, unzip the downloaded file and you will get:
 ```
